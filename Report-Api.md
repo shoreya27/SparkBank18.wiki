@@ -11,7 +11,7 @@
 `curl --location --request GET 'http://127.0.0.1:8020/customer/report/' \`
 `--header 'Content-Type: application/json' \`
 `--data-raw '{`
-    `"type":"multiple",`
+    `"type":"single",`
     `"fromdt": "2021-02-06",`
     `"todt": "2021-02-06",`
     `"customers": [ "9716723882"]`
